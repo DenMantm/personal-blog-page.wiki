@@ -1,0 +1,1 @@
+Resource to investigate -> https://www.pluralsight.com/blog/software-development/john-papa-angular2 
