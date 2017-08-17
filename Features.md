@@ -3,4 +3,18 @@ Feature:
 Side navbar: Will have side navigation with tracing option (when navigating the page it is tracing where currently user is looking)
 
 Blog Section:
-possibility to put the picture within the section
+
+Features:
+
+possibility to add new object types
+
+Minimum:
+picture,
+code blocks,
+paragraph
+
+
+Blog title has 1 - date when populated
+         2 - author
+         3 - comment count
+         4 - how long to read
