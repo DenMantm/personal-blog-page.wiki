@@ -1,6 +1,7 @@
 To Do:
 
-* Fix routing, represent in the routs where we are locationwise
+DONE * Fix routing, represent in the routs where we are locationwise 
+* Save under which snippet currently user is  -  implement cookies or localStorage?
 * Fix snippet retrieve engine - This would require to redo server side data retrieval mechanics
 * Fix double binding directive. add click event listner?
 * Add blog post section, create url routing concept.
