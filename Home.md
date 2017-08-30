@@ -8,3 +8,4 @@ DONE * Fix double binding directive. add click event listner?
 * Add user options -> way to select what edit tools would show
 * Create title page layout
 * Add image edit handling, and adding image as well...
+* Fix controls for the editing and create more convenient buttons
