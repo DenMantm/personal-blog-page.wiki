@@ -12,3 +12,4 @@ DONE * Fix double binding directive. add click event listner?
 * tydi up error handling
 * create not logged in page
 * create password reset facility
+* is it a good idea to use mongodb id as the identifier or the post?
