@@ -9,7 +9,7 @@ DONE * Fix double binding directive. add click event listner?
 * Create title page layout
 * Add image edit handling, and adding image as well...
 * Fix controls for the editing and create more convenient buttons
-* tydi up error handling
+* tydi up error handling and create 404 page and create all other coresponding error code request pages
 * create not logged in page
 * create password reset facility
 * is it a good idea to use mongodb id as the identifier or the post?
