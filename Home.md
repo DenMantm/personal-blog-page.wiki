@@ -9,3 +9,6 @@ DONE * Fix double binding directive. add click event listner?
 * Create title page layout
 * Add image edit handling, and adding image as well...
 * Fix controls for the editing and create more convenient buttons
+* tydi up error handling
+* create not logged in page
+* create password reset facility
