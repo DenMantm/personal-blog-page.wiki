@@ -15,3 +15,4 @@ DONE * Fix double binding directive. add click event listner?
 * is it a good idea to use mongodb id as the identifier or the post?
 * Create plugin for medium editor that will create coe tags in the text itself
 * Create plugin for images
+* Create image upload facility, that can be reused in other apps
