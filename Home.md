@@ -20,3 +20,5 @@ Important:
 * Create plugin for medium editor that will create code tags in the text itself
 * Create plugin for images
 * Create image upload facility, that can be reused in other apps
+* Guard that would check if the content was saved or not
+* Save drafts and post blogs
