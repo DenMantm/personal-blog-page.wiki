@@ -18,6 +18,8 @@ Important:
 * Add image edit handling, and adding image as well...
 * Save drafts and post blogs
 * Count popularity of the blogs
+* blog headder page similar as pluralsight course element
+* check simpleprogrammer.com on how blog is setup
 
 * (DONE) informative messages when saving or failing to save...
 * (DONE) Convert snippets to be extracted from db
