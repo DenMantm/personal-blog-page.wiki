@@ -17,6 +17,7 @@ Important:
 * Create image upload facility, that can be reused in other apps
 * Add image edit handling, and adding image as well...
 * Save drafts and post blogs
+* Count popularity of the blogs
 
 * (DONE) informative messages when saving or failing to save...
 * (DONE) Convert snippets to be extracted from db
